@@ -1,4 +1,4 @@
-|[Discord](https://discord.gg/BKV3DJm)|[BLRS Wiki](https://wiki.purduesigbots.com/hardware/vex-cad/solidworks)|[Latest Release](https://github.com/VEX-CAD/VEX-CAD-Solidworks/releases/latest)|
+|[Discord](https://discord.gg/BKV3DJm)|[BLRS Wiki](https://wiki.purduesigbots.com/vex-cad/solidworks)|[Latest Release](https://github.com/VEX-CAD/VEX-CAD-Solidworks/releases/latest)|
 |---|---|---|
 
 # VEX CAD Solidworks FAQ
