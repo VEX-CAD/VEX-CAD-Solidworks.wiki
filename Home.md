@@ -11,7 +11,7 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 ## Version Specific
 
 #### [[Library v1.0.0 FAQ|1.0.0]] 
-
+#### [[Library v1.1.0 FAQ|1.1.0]] 
 
 ## **Global**
 
@@ -51,6 +51,6 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 
 <summary><b>What version of Solidworks is needed for this library?</b></summary>
 
-> Part files are not backward compatible so version 2018-2019 or newer is required.
+> Part files are not backward compatible so version 2021-2022 or newer is required.
 
 </details>
